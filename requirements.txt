@@ -1,0 +1,13 @@
+# Provisional direct dependencies; not a verified lockfile.
+# Recorded Python 3.12.10; saved SHAP output 0.54.1.
+# Other exact historical versions are not established.
+numpy
+pandas
+scipy
+matplotlib
+seaborn
+scikit-learn
+joblib
+shap==0.54.1
+notebook
+ipykernel

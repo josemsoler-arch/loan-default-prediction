@@ -1,0 +1,63 @@
+
+# Python environments and cache
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Credentials and environment variables
+.env
+.env.*
+*.pem
+*.key
+
+# Raw datasets
+*.csv
+*.parquet
+*.xlsx
+*.xls
+*.jsonl
+*.db
+*.sqlite
+/data/*
+!/data/README.md
+
+# Trained model artifacts
+*.joblib
+*.pkl
+*.pickle
+
+# Private and academic materials
+private/
+academic/
+
+# Unreviewed documents and archives
+*.html
+*.pdf
+*.zip
+*.pptx
+*.ipynb
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.svg
+
+# Approved portfolio materials
+!/notebooks/Loan_Default_Prediction_V2_Professional_Portfolio.ipynb
+!/images/class-distribution.png
+!/images/correlation-heatmap.png
+!/images/feature-importance.png
+!/images/illustrative-financial-benefit.png
+!/images/shap-beeswarm.png
+!/images/shap-global-importance.png
+!/images/threshold-cross-validation.png
+!/images/threshold-error-comparison.png
+!/presentation/Loan_Default_Prediction_Professional_Portfolio.pdf
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Internal publication records
+/PUBLICATION_CHECKLIST.md
